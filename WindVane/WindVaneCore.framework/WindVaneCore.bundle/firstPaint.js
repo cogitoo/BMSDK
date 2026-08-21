@@ -1,0 +1,2 @@
+/* 2021-03-17 15:13:28 */
+!function(){var a=new MutationObserver(function(e){for(var n={IFRAME:1,STYLE:1,HTML:1,BODY:1,HEAD:1,SCRIPT:1,TITLE:1},t=e.length-1;0<=t;t--){var i=e[t].target;if(null!=i)if(1!=i.nodeType||1!=n[i.tagName]&&"none"!=i.style.display){if(!(3==i.nodeType&&i.nodeValue.trim().length<=0))return window.webkit.messageHandlers.WindVaneFirstPaint.postMessage((new Date).getTime()),a.takeRecords(),void a.disconnect()}else;}});a.observe(document.documentElement,{childList:!0,subtree:!0})}();

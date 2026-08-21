@@ -1,0 +1,32 @@
+framework module RiverLogger {
+  umbrella header "RiverLogger.h"
+
+  export *
+  module * { export * }
+  
+  module inspector_command_handler {
+	  requires cplusplus
+	  header "inspector_command_handler.hpp"
+	  export *
+  }
+  module inspector {
+	  requires cplusplus
+	  header "inspector.hpp"
+	  export *
+  }
+  module json {
+	  requires cplusplus
+	  header "json.hpp"
+	  export *
+  }
+  module log_builder {
+	  requires cplusplus
+	  header "log_builder.hpp"
+	  export *
+  }
+  module log {
+	  requires cplusplus
+	  header "log.hpp"
+	  export *
+  }
+}

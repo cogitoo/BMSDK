@@ -1,0 +1,6 @@
+framework module BMWebContainer {
+  umbrella header "BMWebContainer.h"
+  export *
+
+  module * { export * }
+}

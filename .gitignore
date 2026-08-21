@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+xcuserdata/
+DerivedData/
+# 根目录误拆出的 framework 碎片（正式产物在 *.framework 内）
+/BMWebContainer
+/Headers/
+/Info.plist
+/Modules/
+.pdf_pages/
+.tools/
+*.fat.bak
+TBDecodeSDK.framework/TBDecodeSDK.fat.bak
