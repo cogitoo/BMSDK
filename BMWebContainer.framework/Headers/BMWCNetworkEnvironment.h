@@ -21,5 +21,9 @@ typedef enum : NSUInteger {
     // 奇瑞瑶光（HI 星途）
     BMWCCheryYG = 2,
     // 奇瑞风云（奇瑞汽车）
-    BMWCCheryFengYun = 3
+    BMWCCheryFengYun = 3,
+    // icar
+    BMWCCheryICar = 4,
+    // Apollo
+    BMWCCheryApollo = 5
 } BMWCOemType;

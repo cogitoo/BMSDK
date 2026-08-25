@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'BMSDK'
-  s.version          = '3.2.7'
+  s.version          = '3.2.8'
   s.summary          = 'BM Web Container / 充电 H5 容器 SDK（奇瑞）'
   s.description      = <<-DESC
     二进制 SDK，包含 BMWebContainer 及 WindVane、扫码、网络等依赖。

@@ -19,7 +19,7 @@ platform :ios, '11.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'BMSDK', :git => 'https://github.com/cogitoo/BMSDK.git', :tag => '3.2.7'
+  pod 'BMSDK', :git => 'https://github.com/cogitoo/BMSDK.git', :tag => '3.2.8'
   # 或跟踪主分支：
   # pod 'BMSDK', :git => 'https://github.com/cogitoo/BMSDK.git', :branch => 'main'
 end
@@ -61,4 +61,4 @@ podspec 已声明：
 
 ## 版本
 
-podspec：`3.2.7`（对应 SDK `3.2.7-CHERY`）
+podspec：`3.2.8`（对应 SDK `3.2.8-CHERY`）
